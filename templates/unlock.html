@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="center">
+
+    <div class="box">
+        <h1>🔐 Enter the Secret</h1>
+
+        <form method="POST">
+            <input type="password" name="p" placeholder="Hint: you know this 😉" required>
+            <button type="submit">Unlock</button>
+        </form>
+
+        <p class="hint">Only the right person knows this...</p>
+    </div>
+
+</body>
+</html>
